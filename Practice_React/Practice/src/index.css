@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar{
+    width: 2px;
+    background: transparent;
+    color: #000;
+    border-radius: 10px;
+    height: 20px;
+}
