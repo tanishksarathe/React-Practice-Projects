@@ -6,8 +6,8 @@ function App() {
 
   return (
     <>
-      <CarExhibition/>
-      <ToDoList/>
+      {/* <CarExhibition/> */}
+      {/* <ToDoList/> */}
       <DigitalClock/>
     </>
   )

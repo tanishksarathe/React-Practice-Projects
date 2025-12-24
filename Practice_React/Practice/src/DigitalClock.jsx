@@ -1,6 +1,10 @@
-import { useEffect, useState } from "react"
+import { useContext, useEffect, useState } from "react"
+// import { UserContext } from "./ContextFile";
+
 
 const DigitalClock = () => {
+
+    // const value = useContext(UserContext);
 
     const [time, setTime] = useState(new Date());
 
@@ -42,6 +46,8 @@ const DigitalClock = () => {
             <span className='absolute top-1/2 left-2/7 font-bold text-white text-8xl'>{timeParts()}</span>
         </div>
 
+        {/* <div className="text-2xl font-black">{value.user}</div> */}
+        
         <img src="image.png" alt="background" className='h-screen w-screen'/>
         
         
